@@ -1,0 +1,2 @@
+# drinkitt
+Drinkit — Напиток месяца
